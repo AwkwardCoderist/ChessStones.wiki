@@ -1,5 +1,5 @@
 Welcome to the ChessStones wiki!
-###### hehe, unintended workflow interruptions go brrrr
+hehe, unintended workflow interruptions go brrrr
 Это вики по игре.
 # ЧаВо
 1. Как играть?
